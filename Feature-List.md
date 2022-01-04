@@ -9,7 +9,7 @@
 * Users may search for specific items
 # Bonuses:
 ## Categories:
-** Items can be organized by categories
+* * Items can be organized by categories
 ## Chat:
-** A live chat feature
+* * A live chat feature
 
