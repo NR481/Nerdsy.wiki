@@ -1,4 +1,4 @@
-# View all Comments
+## View all Comments
 * If you are not logged in you can view all comments
 * As a logged in user you can view all comments
 ## Add a Comment
