@@ -1,10 +1,10 @@
 ## Shopping Cart
 
-### Add item to cart
+### Add to cart
 
 * As a logged in user, I would like to add items into my cart
 
-### View items in cart
+### View cart
 
 * As a logged in user, I would like to view my items in my cart when I'm on the "/my-cart" page
 
