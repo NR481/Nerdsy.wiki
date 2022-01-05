@@ -1,3 +1,14 @@
+## Product Listings
+### View Listings
+* As a logged-in or logged-out user, I should be able to browse items users have posted for sale. 
+### Create Listings
+* As a logged-in user, I should be able to create listings for items I wish to sell.
+### Update Listings
+* As a logged-in user, I should be able to update listings I have created.  I should not be able to update listings created by other users.
+### Delete Listings
+* As a logged-in user I should be able to delete listings I have created.  I should not be able to delete listings created by other users.
+
+
 ## Shopping Cart
 
 ### Add to cart
