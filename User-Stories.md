@@ -16,7 +16,8 @@
 
 * As a logged in user, I would like to remove items I no longer want to purchase from my cart
 
-##Comments
+## Comments
+
 ### View all Comments
 * If you are not logged in you can view all comments
 * As a logged in user you can view all comments
