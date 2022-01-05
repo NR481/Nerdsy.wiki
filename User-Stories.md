@@ -8,7 +8,7 @@
 
 * As a logged in user, I would like to view my items in my cart when I'm on the "/my-cart" page
 
-### Edit amount of item(s) in cart
+### Update cart
 
 * As a logged in user, I would like to edit the number of an item in my cart
 
