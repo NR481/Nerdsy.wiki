@@ -25,3 +25,6 @@
 * As a logged in user you can edit a comment that you made
 ## Delete a Comment
 * As a logged in user you can delete a comment that you made
+
+## Search Bar
+As a user you can search products or sellers by name
