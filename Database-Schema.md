@@ -32,8 +32,7 @@
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
 | userId         | int           | not null, foreign key |
-| productId      | int           | not null, foreign key |
-| quantity       | int           | not null              |
+| total          | int           | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
@@ -42,8 +41,9 @@
 | Column name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
-| userId         | int           | not null, foreign key |
-| total          | int           | not null              |
+| productId      | int           | not null, foreign key |
+| cartId         | int           | not null, foreign key |
+| quantity       | int           | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
