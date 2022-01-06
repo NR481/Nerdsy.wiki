@@ -32,6 +32,7 @@
 | id             | int           | not null, primary key |
 | userId         | int           | not null, foreign key |
 | productId      | int           | not null, foreign key |
+| quantity       | int           | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
