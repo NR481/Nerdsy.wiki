@@ -22,6 +22,7 @@
 | description    | text          | not null              |
 | imageUrl       | string        | not null              |
 | rating         | int           |                       |
+| category       | string        | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
@@ -33,6 +34,16 @@
 | userId         | int           | not null, foreign key |
 | productId      | int           | not null, foreign key |
 | quantity       | int           | not null              |
+| created_at     | datetime      | not null              |
+| updated_at     | datetime      | not null              |
+
+## Cart Item
+
+| Column name    | Data Type     | Details               |
+|----------------|---------------|-----------------------|
+| id             | int           | not null, primary key |
+| userId         | int           | not null, foreign key |
+| total          | int           | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
