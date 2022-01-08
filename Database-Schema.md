@@ -23,6 +23,7 @@
 | imageUrl       | string        | not null              |
 | rating         | int           |                       |
 | category       | string        | not null              |
+| franchise      | string        |                       |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
