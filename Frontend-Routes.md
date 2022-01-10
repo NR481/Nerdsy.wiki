@@ -1,20 +1,20 @@
 # User-facing Routes
 
-# /
+## /
 ### This page displays the homepage
 * GET /
 
-# /login
+## /login
 ### This page displays the login form
 * GET /login
 * POST /login
 
-# /signup
+## /signup
 ### This page displays the signup form
 * GET /signup
 * POST /signup
 
-# /users
+## /users
 ### This page displays user info, products listed, and the shopping cart
 * GET /users/:id
 * GET /users/:id/cart/:id
@@ -22,14 +22,14 @@
 * PUT /users/:id/cart/:id
 * DELETE /users/:id/cart/:id
 
-# /products
+## /products
 ### This page displays products listed for sale by users
 * GET /products/:id
 * POST /products/:id
 * PUT /products/:id
 * DELETE /products/:id
 
-# /comments
+## /comments
 ### This page displays a comment made for a product
 * GET /comments/:id
 * POST /comments/:id
