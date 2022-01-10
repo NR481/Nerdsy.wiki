@@ -2,6 +2,7 @@
 
 ## Products
 * GET /products
+* GET /products/:id
 * POST /products/:id
 * PUT /products/:id
 * DELETE /products/:id
