@@ -9,7 +9,7 @@
 
 ## Comments
 * GET /products/:id/comments
-* POST /comments/:id
+* POST /comments
 * PUT /comments/:id
 * DELETE /comments/:id
 
